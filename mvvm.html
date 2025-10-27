@@ -1,0 +1,30 @@
+com.farouktouil.orderapp/
+├── MainActivity.kt          # Application entry point
+├── OrderApp.kt              # Hilt application class
+├── core/                    # Core functionality
+│   ├── di/                  # Dependency injection modules
+│   ├── presentation/        # Navigation, UI components
+│   └── util/                # Utilities and constants
+├── order_feature/           # Orders management
+├── deliverer_feature/       # Deliverers management  
+├── product_feature/         # Products management
+├── personnel_feature/       # Staff/personnel management
+├── consultation_feature/    # Tender calls management
+├── barcode_feature/         # Barcode scanning & generation
+├── export_feature/          # Data export functionality
+└── ui/                      # Themes and shared UI components
+
+feature_name/
+├── data/                    # Data Layer
+│   ├── remote/             # API services & models
+│   ├── repository/         # Repository implementations
+│   └── local/              # Local data sources
+├── domain/                  # Domain Layer  
+│   ├── model/              # Domain entities
+│   ├── repository/         # Repository interfaces
+│   └── use_case/           # Business logic
+├── presentation/            # Presentation Layer
+│   ├── viewmodel/          # ViewModels
+│   ├── state/              # UI state classes
+│   └── components/         # Reusable UI components
+└── di/                      # Dependency injection
